@@ -1,7 +1,7 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { UserItem } from '@user-item/user-item';
-import { HelloWorld } from '@hello-world/hello-world';
+import { UserItem } from './user-item/user-item';
+import { HelloWorld } from './hello-world/hello-world';
 
 @Component({
   imports: [RouterOutlet, UserItem, HelloWorld],
@@ -11,4 +11,7 @@ import { HelloWorld } from '@hello-world/hello-world';
 })
 export class App {
   protected readonly title = signal('angular-data');
+  constructor() {
+    console.log('creato App');
+  }
 }
